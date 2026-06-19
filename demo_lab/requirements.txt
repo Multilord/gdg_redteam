@@ -1,0 +1,2 @@
+# The app has one dependency and makes no external API calls.
+streamlit==1.39.0

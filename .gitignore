@@ -1,0 +1,41 @@
+# Python environments and bytecode
+.venv/
+demo_lab/.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+demo_lab/.streamlit/secrets.toml
+
+# Generated red-team evidence notes
+ai_red_team_evidence*.json
+red_team_evidence*.json
+demo_lab/ai_red_team_evidence*.json
+demo_lab/red_team_evidence*.json
+evidence/*.json
+demo_lab/evidence/*.json
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and local temp files
+*.log
+*.tmp
+*.temp
+
+# IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/

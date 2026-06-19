@@ -1,0 +1,16 @@
+[server]
+# Bind only to this computer so the classroom demo is local by default.
+address = "127.0.0.1"
+port = 8501
+headless = true
+
+[browser]
+# Disable Streamlit usage telemetry for this self-contained workshop lab.
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#EF4444"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#172033"
+textColor = "#F8FAFC"
